@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "96729d796f629ec5",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c24e8322395804d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "213233bb5fb4ef12",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10-04-25_CommunicationProtocol.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10-04-25_CommunicationProtocol"
+            }
+          },
+          {
+            "id": "9b55a23e269501b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "09-24-25_InterTaskCommunication.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "09-24-25_InterTaskCommunication"
+            }
+          },
+          {
+            "id": "01c15668bc1be09f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10-01-25_Mutexes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10-01-25_Mutexes"
+            }
+          },
+          {
+            "id": "8d252ff1f5eee2ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10-01-25_Mutexes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10-01-25_Mutexes"
+            }
+          },
+          {
+            "id": "cc7e86972024eef0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10-04-25_CommunicationProtocol.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10-04-25_CommunicationProtocol"
+            }
+          },
+          {
+            "id": "7bcabda76abf5d45",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10-04-25_CommunicationProtocol.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10-04-25_CommunicationProtocol"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c2948069586823d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "341407d69ec26f22",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "225a329f022e2557",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "71014646e2a0e9ac",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3e8cd914fd8eb2ee",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f7ef49a15a053134",
+    "type": "split",
+    "children": [
+      {
+        "id": "93b2de8d68b611ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e000a2d51617a1d7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Slide 5 Timer.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Slide 5 Timer"
+            }
+          },
+          {
+            "id": "57403a62f369ff82",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Slide 5 Timer.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Slide 5 Timer"
+            }
+          },
+          {
+            "id": "6beb89132aed55c1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d88d5a6c32aa190b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Slide 5 Timer.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Slide 5 Timer"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "7bcabda76abf5d45",
+  "lastOpenFiles": [
+    "10-15-25_DeadLock&PriorityInversion.md",
+    "10-08-25_Semaphores.md",
+    "10-04-25_CommunicationProtocol.md",
+    "09-17-25_MemoryManagement.md",
+    "10-01-25_Mutexes.md",
+    "09-24-25_InterTaskCommunication.md",
+    "09-10-25_Task.md",
+    "09-03-25_FreeRTOS.md",
+    "images/Pasted image 20251017221919.png",
+    "Untitled.md",
+    "images/Pasted image 20251017141458.png",
+    "images/Pasted image 20251017020032.png",
+    "images/Pasted image 20251017011414.png",
+    "images/Pasted image 20251017010435.png",
+    "images/Pasted image 20251017010227.png",
+    "images/Pasted image 20251017010114.png",
+    "images/Pasted image 20251015155655.png",
+    "MM-DD-YY_Topic.md",
+    "images/Pasted image 20251010144306.png",
+    "images/Pasted image 20251010143031.png",
+    "images",
+    "midterm/RTOS.md",
+    "midterm/Memory.md",
+    "midterm",
+    "midterm/Slide 5 Timer.md",
+    "Welcome.md"
+  ]
+}
